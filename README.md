@@ -10,3 +10,10 @@ Developed for the **Quantitative Evaluation of Stochastic Models (QESM)** course
 
 ## Overview
 This repository reproduces the quantitative evaluation proposed in the paper regarding the trade-off between **local** and **remote** state allocation strategies for stateful microservices across the cloud–edge continuum.
+
+## Tech Stack
+- **Language:** Java 23
+- **Build & Dependency Management:** Apache Maven
+- **Libraries:**
+  - `org.jgrapht:jgrapht-core` (1.5.2) — graph modeling and algorithms
+  - `org.apache.commons:commons-math3` (3.6.1) — numerical and statistical computations
